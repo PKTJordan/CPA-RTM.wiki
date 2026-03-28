@@ -23,7 +23,7 @@ The IRS sets the baseline for how long tax-related records must be kept, based o
 
 - **IRC § 6501(a):** Standard statute of limitations is 3 years from the filing date or due date, whichever is later. Tax preparers must retain supporting records for at least this period.
 - **IRC § 6501(e):** Extends to 6 years if income is underreported by more than 25%. Extends to 7 years for losses from worthless securities or bad debt deductions.
-- No statute of limitations applies to fraudulent returns or failure to file — records should be kept **indefinitely** in those circumstances.
+- No statute of limitations applies to fraudulent returns or failure to file; records should be kept **indefinitely** in those circumstances.
 - **26 CFR § 31.6001-1:** Employment tax records (Forms 941, W-2s, W-4s) must be kept for 4 years from the return due date or the date taxes were paid, whichever is later.
 
 **References:** [IRC § 6501 (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/6501) | [IRS: How Long Should I Keep Records?](https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records) | [26 CFR § 31.6001-1 (eCFR)](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-C/part-31/subpart-E/section-31.6001-1)
@@ -44,7 +44,7 @@ Under Circular 230, CPAs must return client records promptly upon request, even 
 - **Section 103:** Directs the PCAOB to set record retention standards for auditors of public companies.
 - **Penalties for violation:** Up to $5 million in fines and 20 years' imprisonment.
 
-**References:** [SOX Section 802 (18 U.S.C. § 1520)](https://www.law.cornell.edu/uscode/text/18/1520) | [SOX Section 103 (15 U.S.C. § 7213)](https://www.law.cornell.edu/uscode/text/15/7213) | [SEC: Sarbanes-Oxley Overview](https://www.sec.gov/spotlight/sarbanes-oxley.htm)
+**References:** [SOX Section 802 (18 U.S.C. § 1520)](https://www.law.cornell.edu/uscode/text/18/1520) | [SOX Section 103 (15 U.S.C. § 7213)](https://www.law.cornell.edu/uscode/text/15/7213) | [Sarbanes-Oxley Act of 2002 (Congress.gov)](https://www.congress.gov/bill/107th-congress/house-bill/3763)
 
 ---
 
@@ -66,7 +66,7 @@ Applies to CPA firms that audit publicly traded companies registered with the SE
 
 For non-issuers (private companies not registered with the SEC), AICPA standards generally require a minimum **5-year** retention period from the report release date.
 
-**References:** [AICPA AU-C Section 230](https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html) | [AICPA: Document Retention FAQs for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-faqs-for-tax-practitioners)
+**References:** [AICPA AU-C Section 230 (AICPA-CIMA)](https://www.aicpa-cima.com/research/standards/auditattest/clarifiedsas.html) | [AICPA: Document Retention FAQs for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-faqs-for-tax-practitioners)
 
 ---
 
@@ -77,7 +77,7 @@ For non-issuers (private companies not registered with the SEC), AICPA standards
 - **Permanent retention:** Audit reports, corporate charters, deeds, and year-end financial statements should be retained indefinitely.
 - Where GAAP and IRS standards conflict, firms should apply the longer of the two retention periods.
 
-**References:** [AICPA: Keep or Toss? CPA Firm Record Retention (Journal of Accountancy)](https://www.journalofaccountancy.com/issues/2007/may/keeptossrecordretentionforacpafirm.html) | [AICPA Professional Liability Program: Records Retention Guide](https://www.cpai.com/risk-management/records-retention)
+**References:** [AICPA: Document Retention Policy Template for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-policy-template-for-tax-practitioners) | [AICPA: Document Retention FAQs for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-faqs-for-tax-practitioners)
 
 ---
 
@@ -135,15 +135,15 @@ The table below summarizes the primary federal retention requirements. Always ap
 | Employment tax records (Forms 941, W-2, W-4) | 4 years from return due date or payment date, whichever is later | 26 CFR § 31.6001-1 |
 | Payroll records | 3 years minimum | FLSA |
 | Retirement plan records (401k, employer matches) | 6 years (supersedes IRS 4-year rule) | ERISA § 107 |
-| Audit workpapers — public company clients | 7 years from report release date | PCAOB AS 1215 / SOX § 802 |
-| Audit workpapers — private company clients | 5 years from report release date | AICPA AU-C § 230 |
+| Audit workpapers (public company clients) | 7 years from report release date | PCAOB AS 1215 / SOX § 802 |
+| Audit workpapers (private company clients) | 5 years from report release date | AICPA AU-C § 230 |
 | Year-end financial statements, audit reports, corporate charters | Permanent | AICPA / GAAP |
 | Trade blotters and general ledgers (broker-dealer context) | 6 years (first 2 years immediately accessible) | SEC Rule 17a-4 |
 | Customer account records (broker-dealer context) | 6 years after account closure | SEC Rule 17a-4 |
-| Business communications — email, text, social media (broker-dealer context) | 3 years | SEC Rule 17a-4 |
+| Business communications: email, text, social media (broker-dealer context) | 3 years | SEC Rule 17a-4 |
 | Trade confirmations and account statements (broker-dealer context) | 3 years | SEC Rule 17a-4 |
-| Financial records — bank statements, canceled checks, trial balances (broker-dealer context) | 3 years | SEC Rule 17a-4 |
-| Corporate formation records — articles of incorporation, minute books (broker-dealer context) | Life of enterprise | SEC Rule 17a-4 |
+| Financial records: bank statements, canceled checks, trial balances (broker-dealer context) | 3 years | SEC Rule 17a-4 |
+| Corporate formation records: articles of incorporation, minute books (broker-dealer context) | Life of enterprise | SEC Rule 17a-4 |
 
 ---
 
@@ -173,7 +173,7 @@ State rules for CPA document retention are not codified in a single national dat
 
 ### Uniform Preservation of Private Business Records Act (UPPBRA)
 
-Eight states have adopted this standard: **Colorado, Georgia, Illinois, Maryland, New Hampshire, North Dakota, Oklahoma, and Texas**. It establishes a default minimum **3-year** retention period for business records not otherwise governed by a specific federal or state statute. This serves as a useful floor when no other rule applies to a specific record type.
+Eight states have adopted this standard: **Colorado, Georgia, Illinois, Maryland, New Hampshire, North Dakota, Oklahoma, and Texas**. It establishes a default minimum **3-year** retention period for business records not otherwise governed by a specific federal or state statute. This acts as a baseline when no other rule applies to a specific record type.
 
 **References:** [Uniform Law Commission: UPPBRA Overview](https://www.uniformlaws.org/committees/community-home?CommunityKey=bb46f8e8-a714-4ef5-b693-aa9fc3bc13a2) | [US Chamber of Commerce: Business Document Retention Guide](https://www.uschamber.com/co/run/business-finances/document-retention-policy)
 
@@ -186,7 +186,7 @@ State statutes of limitations for professional liability claims directly affect 
 - **Standard statute of limitations period:** The window in which a plaintiff can file suit for negligence. Generally begins on the date of the alleged negligent act.
 - **Discovery rule:** Many states provide that the limitations period does not begin to run until the client discovers, or reasonably should have discovered, that they were harmed. This can significantly extend exposure windows.
 
-Given this variability, the AICPA and CPA liability insurers generally recommend applying the longest applicable retention period across all records as a practical risk management approach, rather than trying to maintain different schedules by client or engagement type.
+Because of this variability, the AICPA and CPA liability insurers generally recommend applying the longest applicable retention period across all records as a practical risk management approach, rather than maintaining different schedules by client or engagement type.
 
 **References:** [AICPA: CPA Firm Record Retention (Journal of Accountancy)](https://www.journalofaccountancy.com/issues/2007/may/keeptossrecordretentionforacpafirm.html) | [NASBA: State Board Directory](https://nasba.org/stateboards/)
 
@@ -201,7 +201,7 @@ In addition to engagement-related retention rules, state boards of accountancy c
 
 Because these requirements vary significantly by state, CPAs should verify current rules with each state board where they are licensed to practice.
 
-**References:** [NASBA: State Board Directory](https://nasba.org/stateboards/) | [AICPA: Peer Review Program](https://www.aicpa.org/interestareas/peerreview.html)
+**References:** [NASBA: State Board Directory](https://nasba.org/stateboards/) | [AICPA: Peer Review Program](https://www.aicpa-cima.com/interestareas/peerreview.html)
 
 ---
 
@@ -215,11 +215,44 @@ When litigation is anticipated or underway, normal retention and disposal schedu
 
 ---
 
-### Electronic Records
+### Physical vs. Digital Records
 
-The IRS and AICPA permit the use of electronic records in lieu of paper originals, provided the electronic copies are complete, unaltered, and stored securely. For firms subject to SEC Rule 17a-4, electronic records must meet WORM or audit-trail storage standards. Digital records should be encrypted, access-controlled, and backed up.
+The retention periods in this guide apply equally to paper and electronic records. No federal law requires CPA firms to maintain paper originals if digital copies are complete, legible, and accessible. Firms that scan and store paper records digitally can destroy the originals once the digital copy is verified, with limited exceptions.
 
-**References:** [IRS Rev. Proc. 98-25: Electronic Recordkeeping Requirements](https://www.irs.gov/pub/irs-drop/rp-98-25.pdf) | [NIST SP 800-111: Guide to Storage Encryption](https://csrc.nist.gov/publications/detail/sp/800-111/final)
+**IRS requirements for digital records:**
+
+- Electronic records must be organized, indexed, and readable
+- The IRS must be able to access, read, and print them during an examination
+- All requirements that apply to paper records apply equally to electronic records
+- Firms may choose any recordkeeping system suited to their operations, including cloud-based and accounting software platforms
+
+**SEC Rule 17a-4 digital-specific requirements (broker-dealer context only):**
+
+- Records must be stored in WORM (Write Once, Read Many) format or an audit-trail system that logs all access and changes
+- Two copies on separate storage media
+- The firm must be able to download records to a readable format on demand
+- A third-party access agreement with the storage provider is required
+
+**PCAOB and AICPA standards:**
+
+Neither PCAOB AS 1215 nor AICPA AU-C 230 distinguishes between physical and digital format for retention period purposes. Both require the final archive to be complete, organized, and retrievable for the required retention window.
+
+**Physical record storage best practices:**
+
+- Fireproof, climate-controlled storage
+- Off-site backup copies for critical records
+- Organized with a clear index and retrieval system
+- Access restricted to authorized personnel
+
+**Digital record storage best practices:**
+
+- Encrypted at rest and in transit
+- Backed up to at least one separate location (off-site or cloud)
+- Access controls with audit logs
+- Tested periodically to confirm files remain readable
+- Document the date and method if converting paper records to digital format
+
+**References:** [IRS: What Kind of Records Should I Keep?](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep) | [NIST SP 800-111: Guide to Storage Encryption](https://csrc.nist.gov/publications/detail/sp/800-111/final) | [SEC Rule 17a-4 Electronic Recordkeeping (eCFR)](https://www.ecfr.gov/current/title-17/chapter-II/part-240/section-240.17a-4)
 
 ---
 
@@ -231,15 +264,15 @@ The duty to protect client confidentiality does not end when a retention period 
 - **Digital:** NIST SP 800-88 compliant erasure or physical destruction of media.
 - Third-party service providers specializing in compliant records destruction are available and commonly used by CPA firms.
 
-**References:** [NIST SP 800-88 Rev. 1: Guidelines for Media Sanitization](https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final) | [FTC: Disposal Rule (16 CFR Part 682)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-682)
+**References:** [NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization](https://csrc.nist.gov/pubs/sp/800/88/r2/final) | [FTC: Disposal Rule (16 CFR Part 682)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-682)
 
 ---
 
 ### The Practical Safe Harbor
 
-Given the complexity of overlapping requirements, many CPA firms adopt a single retention period applied uniformly across all client records and workpapers — typically **7 years** — to reduce administrative overhead and minimize liability exposure. This approach is widely supported by AICPA guidance and professional liability insurers.
+With multiple overlapping requirements from different sources, many CPA firms adopt a single retention period applied uniformly across all client records and workpapers, typically **7 years**, to reduce administrative overhead and minimize liability exposure. This approach is widely supported by AICPA guidance and professional liability insurers.
 
-**References:** [AICPA Professional Liability Program: Records Retention Guide](https://www.cpai.com/risk-management/records-retention) | [AICPA: Document Retention FAQs for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-faqs-for-tax-practitioners)
+**References:** [AICPA: Document Retention Policy Template for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-policy-template-for-tax-practitioners) | [AICPA: Document Retention FAQs for Tax Practitioners](https://www.aicpa-cima.com/resources/article/document-retention-faqs-for-tax-practitioners)
 
 ---
 
