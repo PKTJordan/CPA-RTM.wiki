@@ -1,4 +1,3 @@
-# Document Retention Guide for CPA Firms
 *A reference guide to federal and state retention requirements*
 
 ---
