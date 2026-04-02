@@ -13,27 +13,42 @@ This document covers the federal regulations, professional standards, and state 
 
 ---
 
+## What This Means in Practice
+
+The regulations covered in this document point to three core obligations every CPA firm needs to address before deploying AI tools.
+
+**1. Vet your AI vendors like any other vendor holding client data.**
+An AI tool that processes client financial data, tax information, or protected health information is a data vendor. The same due diligence that applies to a payroll processor or cloud accounting platform applies here. Before using any AI tool with real client data, confirm the vendor has a signed data processing agreement or business associate agreement (where HIPAA applies), that their security practices meet your WISP requirements under GLBA, and that they do not use your client data to train their models without explicit consent. Uploading client data to a consumer-grade AI tool with no vendor agreement in place likely violates AICPA ET 1.700.001 and may violate GLBA, HIPAA, and multiple state privacy laws depending on where your clients are located.
+
+**2. Put a firm-wide AI use policy in writing.**
+Several regulations now require or strongly imply that firms have documented policies governing AI use. Your WISP under the FTC Safeguards Rule must cover all systems that handle nonpublic personal information, which includes AI tools. State laws in Utah, Colorado, Texas, and Connecticut impose specific requirements that vary by jurisdiction. A written policy ensures your staff knows which tools are approved, what client data can and cannot be entered into them, how to disclose AI use when clients ask, and what the review process is before AI-generated work product leaves the firm. Without a written policy, individual staff members make these decisions on their own, and the firm still owns the liability.
+
+**3. A human must review and verify AI output before it is used.**
+This is not a best practice; it is a regulatory requirement. IRS Circular 230 holds practitioners responsible for the accuracy of all advice and return positions regardless of how they were prepared. The IRS's own AI governance policy (IRM 10.24.1) requires human verification of AI-generated content before use or presentation. The AICPA Code requires due care and prohibits presenting false or misleading results as professional work. No AI tool, regardless of how capable it is, satisfies these obligations on its own. The CPA signs the return, issues the opinion, and stands behind the advice. AI can assist with the work; it cannot take professional responsibility for it.
+
+---
+
 ## Quick Reference: Regulations and Standards Applicable to CPAs Using AI
 
 The table below summarizes the primary rules that apply when CPAs use AI tools. Always apply the most stringent requirement when multiple rules overlap.
 
-| Regulation / Standard | How It Applies to CPAs Using AI | Effective Date/Last Update |
+| Regulation / Standard | How It Applies to CPAs Using AI | Effective Date |
 |---|---|---|
-| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | [06/12/2014](https://www.irs.gov/pub/irs-pdf/pcir230.pdf) |
+| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | human plz halp |
 | IRS IRM 10.24.1 | Establishes IRS policy prohibiting input of sensitive information into unauthorized AI systems and requiring human verification of AI-generated content before use or presentation. | [02/10/2026](https://www.irs.gov/irm/part10/irm_10-024-001r) |
-| IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | [06/01/2024](https://www.irs.gov/pub/irs-pdf/p4557.pdf) |
+| IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | human plz halp |
 | FTC Safeguards Rule / GLBA (16 CFR Part 314) | CPAs classified as financial institutions under GLBA must include AI tools in their WISP. Covers all systems handling nonpublic personal information (NPI). | [06/09/2023](https://www.ftc.gov/legal-library/browse/rules/safeguards-rule) |
 | SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | Applies to CPAs auditing or advising SEC-registered public companies. AI-related cybersecurity incidents and risk programs may trigger material disclosure obligations. Not applicable to CPAs whose practice does not involve public company clients. | [12/18/2023](https://www.sec.gov/rules/final/2023/33-11216.pdf) |
-| AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | [12/1/2025](https://pub.aicpa.org/codeofconduct/ethicsresources/et-cod.pdf) |
+| AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | human plz halp |
 | AICPA SSTSs | Members remain responsible for all tax return positions regardless of AI involvement. SSTS No. 1 applies to any position taken using AI-generated analysis. | [01/01/2024](https://www.aicpa-cima.com/resources/article/statements-on-standards-for-tax-services) |
-| AICPA SASs | AI tools used in engagements are subject to the same oversight requirements as any other technology the auditor deploys. The auditor retains full responsibility for procedures and conclusions. | [02/22/2026](https://www.aicpa-cima.com/resources/download/aicpa-statements-on-auditing-standards-currently-effective) |
-| PCAOB AS 1105 | Existing audit evidence standards apply when AI tools are used in public company audits. No AI-specific standard yet; IT general control standards apply. | [10/01/2025](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-providing-examples-of-the-application--of-paragraph-10a-of-as-1105--audit-evidence) |
+| AICPA SASs | AI tools used in engagements are subject to the same oversight requirements as any other technology the auditor deploys. The auditor retains full responsibility for procedures and conclusions. | human plz halp |
+| PCAOB AS 1105 | Existing audit evidence standards apply when AI tools are used in public company audits. No AI-specific standard yet; IT general control standards apply. | human plz halp |
 | CA CCPA / CPRA | AI processing of personal data belonging to California residents must comply with consumer privacy rights, including purpose limitation and data minimization. | [01/01/2023](https://oag.ca.gov/privacy/ccpa) |
 | Colorado AI Act (SB 24-205) | CPAs using AI in high-risk decisions affecting consumers (e.g., credit assessments, tax filing recommendations) may be subject to state-level requirements. | [02/01/2026](https://leg.colorado.gov/bills/sb24-205) |
 | Utah AI Policy Act (SB 149) | CPAs in regulated professions must disclose use of generative AI to clients when asked. Disclosure is required when AI is used for text, audio, or visual communication in the course of providing professional services. | [05/01/2024](https://le.utah.gov/~2024/bills/static/SB0149.html) |
 | Texas TRAIGA (HB 149) | Prohibits specific harmful AI uses including manipulation and discrimination. Narrower in scope than other state laws; does not impose comprehensive requirements on CPA firms but prohibits deceptive or harmful AI practices that could arise in client-facing work. | [01/01/2026](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149) |
 | Connecticut PA 25-113 | Amends the CT Data Privacy Act to require disclosure when personal data is used to train LLMs. Applies to any firm subject to CTDPA, including professional service firms that use client data to train or fine-tune AI models. | [07/01/2026](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00113-R00SB-00001-PA.PDF) |
-| HIPAA | AI vendors that process PHI on behalf of a covered entity require a BAA and must meet HIPAA security standards. | [12/27/2024](https://www.hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/factsheet/index.html) |
+| HIPAA | AI vendors that process PHI on behalf of a covered entity require a BAA and must meet HIPAA security standards. | human plz halp |
 
 ---
 
