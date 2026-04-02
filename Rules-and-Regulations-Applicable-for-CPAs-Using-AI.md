@@ -17,6 +17,28 @@ This document is maintained as a living reference. All cited sources link to off
 
 ---
 
+## Quick Reference: Regulations and Standards Applicable to CPAs Using AI
+
+The table below summarizes the primary rules that apply when CPAs use AI tools. Always apply the most stringent requirement when multiple rules overlap.
+
+| Regulation / Standard | How It Applies to CPAs Using AI | Authority |
+|---|---|---|
+| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner — not the AI tool — remains responsible for all advice and return positions. | IRS |
+| IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | IRS |
+| FTC Safeguards Rule (16 CFR Part 314) | Tax preparers classified as financial institutions under GLBA must include AI tools in their written information security program (WISP). | FTC / GLBA |
+| SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | CPAs advising public company clients must understand AI-related cybersecurity risks that may trigger material incident disclosure obligations. | SEC |
+| NIST AI Risk Management Framework (AI RMF 1.0) | Voluntary but widely adopted framework for identifying and managing AI-related risks. Recommended baseline for firms evaluating or deploying AI tools. | NIST |
+| AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | AICPA |
+| AICPA Statements on Standards for Tax Services (SSTSs) | Members remain responsible for all tax return positions regardless of AI involvement. SSTS No. 1 applies to any position taken using AI-generated analysis. | AICPA |
+| AICPA Statements on Auditing Standards (SASs) | AI tools used in engagements are treated as audit tools under GAAS. The auditor retains full responsibility for procedures and conclusions. | AICPA |
+| PCAOB AS 1105 | Existing audit evidence standards apply when AI tools are used in public company audits. No AI-specific standard yet; IT general control standards apply. | PCAOB |
+| California CCPA / CPRA | AI processing of personal data belonging to California residents must comply with consumer privacy rights, including purpose limitation and data minimization. | CA DOJ |
+| Colorado AI Act (SB 24-205) | CPAs using AI in high-risk decisions affecting consumers (e.g., credit assessments, tax filing recommendations) may be subject to state-level requirements. | CO AG |
+| Gramm-Leach-Bliley Act (GLBA) | CPA firms providing financial or tax services must cover AI tools in their information security programs and protect nonpublic personal information (NPI). | FTC |
+| HIPAA | AI vendors that process protected health information (PHI) on behalf of a covered entity require a Business Associate Agreement (BAA) and must meet HIPAA security standards. | HHS |
+
+---
+
 ## Federal Regulations and Agency Guidance
 
 ### Internal Revenue Service (IRS)
@@ -33,7 +55,7 @@ Relevant sections: Section 10.22 (Diligence as to Accuracy), Section 10.33 (Best
 **IRS Ongoing Guidance on Generative AI**
 The IRS has acknowledged the use of AI in tax administration and is actively evaluating its use by practitioners. CPAs should monitor the IRS Newsroom and Tax Pro Center for updated guidance.
 
-**References:** [IRS Newsroom](https://www.irs.gov/newsroom) | [IRS Tax Pro Center](https://www.irs.gov/tax-professionals)
+**References:** [IRS Strategic Operating Plan (AI Initiatives)](https://www.irs.gov/about-irs/strategic-plan) | [IRS Tax Pro Center](https://www.irs.gov/tax-professionals)
 
 ---
 
@@ -222,11 +244,9 @@ For more information, visit [pktech.net](https://pktech.net).
 
 | Acronym | Full Name | Description |
 |---|---|---|
-| AI | Artificial Intelligence | Computer systems designed to perform tasks that typically require human intelligence, such as analysis, prediction, and decision-making. |
 | AICPA | American Institute of Certified Public Accountants | The national professional organization for CPAs in the United States that sets ethical and technical standards for the profession. |
 | BAA | Business Associate Agreement | A contract required under HIPAA between a covered entity and a vendor that handles protected health information on its behalf. |
 | CCPA | California Consumer Privacy Act | A California state law that grants consumers rights over their personal data and imposes obligations on businesses that collect or process it. |
-| CPA | Certified Public Accountant | A licensed accounting professional who has met state education, examination, and experience requirements. |
 | CPE | Continuing Professional Education | Ongoing education required to maintain a CPA license. |
 | CPRA | California Privacy Rights Act | A 2020 California ballot initiative that significantly expanded the CCPA and created the California Privacy Protection Agency. |
 | DPA | Data Processing Agreement | A contract governing how a vendor may process personal data on behalf of a controller, required under GDPR and many state privacy laws. |
@@ -254,3 +274,4 @@ For more information, visit [pktech.net](https://pktech.net).
 
 - **v1.0 (2026-04-01):** Initial document created. Includes federal regulations (IRS Circular 230, FTC Safeguards Rule, SEC cybersecurity rules, EO 14110, NIST AI RMF), professional standards (AICPA Code, SSTSs, SASs, PCAOB), state regulations (California, Colorado), and data privacy requirements (GLBA, HIPAA, AICPA confidentiality).
   - **v1.1 (2026-04-01):** Removed document retention quick reference section (not relevant to AI wiki). Removed table of contents. Updated reference style to inline pipe-separated links. Added PK Tech disclaimer and subtitle. Updated acronym table to three-column format; added SOC 2; removed retention-only entries.
+  - **v1.2 (2026-04-01):** Fixed IRS AI guidance reference to point to IRS Strategic Operating Plan instead of generic newsroom URL. Added quick reference table summarizing regulations, CPA applicability, and authority. Removed AI and CPA from acronym table.
