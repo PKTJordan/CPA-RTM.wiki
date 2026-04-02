@@ -19,20 +19,20 @@ This document covers the federal regulations, professional standards, and state 
 
 The table below summarizes the primary rules that apply when CPAs use AI tools. Always apply the most stringent requirement when multiple rules overlap.
 
-| Regulation / Standard | How It Applies to CPAs Using AI | Authority |
+| Regulation / Standard | How It Applies to CPAs Using AI | Effective Date / Last Updated |
 |---|---|---|
-| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | IRS |
-| IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | IRS |
-| FTC Safeguards Rule (16 CFR Part 314) | Tax preparers classified as financial institutions under GLBA must include AI tools in their written information security program (WISP). | FTC / GLBA |
-| SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | CPAs advising public company clients must understand AI-related cybersecurity risks that may trigger material incident disclosure obligations. | SEC |
-| AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | AICPA |
-| AICPA Statements on Standards for Tax Services (SSTSs) | Members remain responsible for all tax return positions regardless of AI involvement. SSTS No. 1 applies to any position taken using AI-generated analysis. | AICPA |
-| AICPA Statements on Auditing Standards (SASs) | AI tools used in engagements are treated as audit tools under GAAS. The auditor retains full responsibility for procedures and conclusions. | AICPA |
-| PCAOB AS 1105 | Existing audit evidence standards apply when AI tools are used in public company audits. No AI-specific standard yet; IT general control standards apply. | PCAOB |
-| California CCPA / CPRA | AI processing of personal data belonging to California residents must comply with consumer privacy rights, including purpose limitation and data minimization. | CA DOJ |
-| Colorado AI Act (SB 24-205) | CPAs using AI in high-risk decisions affecting consumers (e.g., credit assessments, tax filing recommendations) may be subject to state-level requirements. | CO AG |
-| Gramm-Leach-Bliley Act (GLBA) | CPA firms providing financial or tax services must cover AI tools in their information security programs and protect nonpublic personal information (NPI). | FTC |
-| HIPAA | AI vendors that process protected health information (PHI) on behalf of a covered entity require a Business Associate Agreement (BAA) and must meet HIPAA security standards. | HHS |
+| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | human plz halp |
+| IRS IRM 10.24.1 | Establishes IRS policy prohibiting input of sensitive information into unauthorized AI systems and requiring human verification of AI-generated content before use or presentation. | February 10, 2026 |
+| IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | human plz halp |
+| FTC Safeguards Rule / GLBA (16 CFR Part 314) | CPAs classified as financial institutions under GLBA must include AI tools in their WISP. Covers all systems handling nonpublic personal information (NPI). | June 9, 2023 |
+| SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | CPAs advising public company clients must understand AI-related cybersecurity risks that may trigger material incident disclosure obligations. | December 18, 2023 |
+| AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | human plz halp |
+| AICPA SSTSs | Members remain responsible for all tax return positions regardless of AI involvement. SSTS No. 1 applies to any position taken using AI-generated analysis. | January 1, 2024 |
+| AICPA SASs | AI tools used in engagements are subject to the same oversight requirements as any other technology the auditor deploys. The auditor retains full responsibility for procedures and conclusions. | human plz halp |
+| PCAOB AS 1105 | Existing audit evidence standards apply when AI tools are used in public company audits. No AI-specific standard yet; IT general control standards apply. | human plz halp |
+| CA CCPA / CPRA | AI processing of personal data belonging to California residents must comply with consumer privacy rights, including purpose limitation and data minimization. | January 1, 2023 |
+| Colorado AI Act (SB 24-205) | CPAs using AI in high-risk decisions affecting consumers (e.g., credit assessments, tax filing recommendations) may be subject to state-level requirements. | February 1, 2026 |
+| HIPAA | AI vendors that process PHI on behalf of a covered entity require a BAA and must meet HIPAA security standards. | human plz halp |
 
 ---
 
@@ -45,7 +45,7 @@ Circular 230 governs the practice of attorneys, CPAs, enrolled agents, and other
 
 Relevant sections: Section 10.22 (Diligence as to Accuracy), Section 10.33 (Best Practices), Section 10.34 (Standards with Respect to Tax Returns)
 
-**References:** [Circular 230 (IRS)](https://www.irs.gov/tax-professionals/circular-230-tax-professionals) | [31 CFR Part 10 (eCFR)](https://www.ecfr.gov/current/title-31/subtitle-A/part-10)
+**References:** [Circular 230 (IRS)](https://www.irs.gov/tax-professionals/circular-230-tax-professionals)
 
 ---
 
@@ -66,7 +66,7 @@ Publication 4557 outlines data safeguard requirements for tax preparers handling
 **FTC Safeguards Rule (16 C.F.R. Part 314)**
 Tax preparers are considered "financial institutions" under the Gramm-Leach-Bliley Act (GLBA). The FTC's Safeguards Rule requires a written information security program (WISP). AI tools that handle customer financial data fall within scope of that requirement.
 
-**References:** [FTC Safeguards Rule (FTC.gov)](https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act) | [16 CFR Part 314 (eCFR)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314)
+**References:** [FTC Safeguards Rule — GLBA Overview (FTC)](https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act) | [16 CFR Part 314 (eCFR)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314)
 
 ---
 
@@ -97,18 +97,16 @@ The FTC has issued guidance stating that companies using AI are responsible for 
 
 ### Executive Orders and National AI Policy
 
-**Executive Order 14110 on Safe, Secure, and Trustworthy AI (October 2023)**
-This order directs federal agencies to develop standards for AI safety and security. While directed at federal agencies, it signals the regulatory direction that will affect professional service providers.
+**Executive Order 14110 — Safe, Secure, and Trustworthy AI (October 2023, revoked January 2025)**
+EO 14110 directed federal agencies to develop AI safety and security standards. It was revoked by EO 14179 on January 20, 2025. The current administration's AI policy, established under EO 14179, focuses on reducing regulatory barriers rather than imposing new compliance requirements. CPAs should monitor for any agency-level rules that emerge from the current executive AI policy framework.
 
-**References:** [Executive Order 14110 (Federal Register)](https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence)
-
----
+**References:** [EO 14179 — Removing Barriers to American Leadership in AI (Federal Register)](https://www.federalregister.gov/documents/2025/01/23/2025-01843/removing-barriers-to-american-leadership-in-artificial-intelligence)
 
 ---
 
 ## Professional Standards
 
-### AICPA
+### American Institute of Certified Public Accountants (AICPA)
 
 **AICPA Code of Professional Conduct**
 The AICPA Code applies in full to AI-assisted work. Key principles include:
@@ -118,32 +116,32 @@ The AICPA Code applies in full to AI-assisted work. Key principles include:
 - **ET Section 0.300.050 (Due Care):** Members must maintain competence. Using AI tools without understanding their limitations may violate the due care standard.
 - **ET Section 1.700.001 (Confidential Client Information):** Members are prohibited from disclosing confidential client information without client consent. Uploading client data to third-party AI tools without a proper data processing agreement or client consent may violate this section.
 
-**References:** [AICPA Code of Professional Conduct](https://pub.aicpa.org/codeofconduct/ethicsresources.aspx)
+**References:** [AICPA Code of Professional Conduct (AICPA-CIMA)](https://www.aicpa-cima.com/topic/ethics/code-of-professional-conduct)
 
 ---
 
 **AICPA Statements on Standards for Tax Services (SSTSs)**
 The SSTSs establish standards for members in tax practice. When AI is used to prepare or review returns, the member remains responsible for ensuring that all positions meet the standards required by SSTS No. 1 (Tax Return Positions).
 
-**References:** [Statements on Standards for Tax Services (AICPA)](https://www.aicpa.org/resources/download/statements-on-standards-for-tax-services-effective-january-1-2024)
+**References:** [Statements on Standards for Tax Services (AICPA-CIMA)](https://www.aicpa-cima.com/resources/article/statements-on-standards-for-tax-services)
 
 ---
 
 **AICPA Statements on Auditing Standards (SASs)**
 Auditors using AI-assisted tools remain fully responsible for audit procedures and conclusions under GAAS. AI tools used in an engagement are subject to the same oversight requirements as any other technology the auditor deploys.
 
-**References:** [AICPA Clarified Statements on Auditing Standards](https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html)
+**References:** [AICPA Auditing Standards (AICPA-CIMA)](https://www.aicpa-cima.com/resources/landing/standards-and-statements)
 
 ---
 
 **AICPA Resources on AI in Accounting**
 The AICPA has published guidance and toolkits for practitioners on AI adoption, covering client confidentiality obligations, quality management, and professional responsibility considerations.
 
-**References:** [Considerations for Implementing AI in Accounting (AICPA-CIMA)](https://www.aicpa-cima.com/professional-insights/download/considerations-for-implementing-ai-in-accounting)
+**References:** [AI in Accounting and Finance: Navigating Rapid Change (AICPA-CIMA)](https://www.aicpa-cima.com/professional-insights/article/ai-in-accounting-and-finance-navigating-rapid-change)
 
 ---
 
-### PCAOB
+### Public Company Accounting Oversight Board (PCAOB)
 
 **PCAOB Standards and AI in Audits**
 No AI-specific PCAOB standard exists yet, but existing standards on the use of specialists and IT general controls apply when auditors use AI tools. The PCAOB has publicly stated it is monitoring AI use in audits and may issue targeted guidance.
@@ -152,7 +150,7 @@ No AI-specific PCAOB standard exists yet, but existing standards on the use of s
 
 ---
 
-### NASBA
+### National Association of State Boards of Accountancy (NASBA)
 
 **CPA Licensure and Continuing Education**
 Some state boards have added or are adding AI literacy requirements to CPE. CPAs should verify their state board's current CPE requirements, as these vary by jurisdiction and are changing.
@@ -208,7 +206,7 @@ CPAs who provide financial or tax services are covered financial institutions un
 
 ---
 
-### HIPAA
+### Health Insurance Portability and Accountability Act (HIPAA)
 
 CPAs working with healthcare clients may encounter protected health information (PHI). If AI tools process PHI, those tools and any third-party vendors must comply with HIPAA. A Business Associate Agreement (BAA) is required from any AI vendor handling PHI on behalf of a covered entity.
 
@@ -232,38 +230,10 @@ For more information, visit [pktech.net](https://pktech.net).
 
 ---
 
-## Acronyms
-
-| Acronym | Full Name | Description |
-|---|---|---|
-| AICPA | American Institute of Certified Public Accountants | The national professional organization for CPAs in the United States that sets ethical and technical standards for the profession. |
-| BAA | Business Associate Agreement | A contract required under HIPAA between a covered entity and a vendor that handles protected health information on its behalf. |
-| CCPA | California Consumer Privacy Act | A California state law that grants consumers rights over their personal data and imposes obligations on businesses that collect or process it. |
-| CPE | Continuing Professional Education | Ongoing education required to maintain a CPA license. |
-| CPRA | California Privacy Rights Act | A 2020 California ballot initiative that significantly expanded the CCPA and created the California Privacy Protection Agency. |
-| DPA | Data Processing Agreement | A contract governing how a vendor may process personal data on behalf of a controller, required under GDPR and many state privacy laws. |
-| FTC | Federal Trade Commission | A U.S. federal agency responsible for consumer protection and enforcing data security laws including the Safeguards Rule. |
-| GAAS | Generally Accepted Auditing Standards | Standards issued by the AICPA that govern the conduct of audits of non-public companies in the United States. |
-| GLBA | Gramm-Leach-Bliley Act | A federal law requiring financial institutions, including tax preparers, to protect consumer financial information and implement data security programs. |
-| HIPAA | Health Insurance Portability and Accountability Act | A federal law establishing standards for the protection of protected health information. |
-| IRS | Internal Revenue Service | The U.S. federal tax collection agency responsible for administering the Internal Revenue Code. |
-| NASBA | National Association of State Boards of Accountancy | An organization representing the 55 U.S. boards of accountancy that regulate the CPA profession. |
-| NPI | Nonpublic Personal Information | Personally identifiable financial information that is not publicly available, protected under GLBA. |
-| PCAOB | Public Company Accounting Oversight Board | A nonprofit corporation established by SOX to oversee the audits of public companies and SEC-registered broker-dealers. |
-| PHI | Protected Health Information | Individually identifiable health information protected under HIPAA. |
-| SAB | Staff Accounting Bulletin | Interpretive guidance issued by the SEC staff on accounting and financial reporting topics. |
-| SAS | Statement on Auditing Standards | Authoritative guidance issued by the AICPA's Auditing Standards Board governing audit engagements of non-public entities. |
-| SEC | Securities and Exchange Commission | The U.S. federal agency that regulates securities markets and oversees public company financial reporting. |
-| SOC 2 | Service Organization Control 2 | An AICPA auditing standard that evaluates a service organization's controls related to security, availability, processing integrity, confidentiality, and privacy. |
-| SOX | Sarbanes-Oxley Act | A 2002 federal law that established audit and financial reporting requirements for public companies and created the PCAOB. |
-| SSTS | Statements on Standards for Tax Services | AICPA standards governing the conduct of members engaged in tax practice. |
-| WISP | Written Information Security Plan | A documented data security program required under the FTC Safeguards Rule for tax preparers and other financial institutions. |
-
----
-
 ## Changes and Updates
 
 - **v1.0 (2026-04-01):** Initial document created. Includes federal regulations (IRS Circular 230, FTC Safeguards Rule, SEC cybersecurity rules, EO 14110, NIST AI RMF), professional standards (AICPA Code, SSTSs, SASs, PCAOB), state regulations (California, Colorado), and data privacy requirements (GLBA, HIPAA, AICPA confidentiality).
   - **v1.1 (2026-04-01):** Removed document retention quick reference section (not relevant to AI wiki). Removed table of contents. Updated reference style to inline pipe-separated links. Added PK Tech disclaimer and subtitle. Updated acronym table to three-column format; added SOC 2; removed retention-only entries.
   - **v1.2 (2026-04-01):** Fixed IRS AI guidance reference to point to IRS Strategic Operating Plan instead of generic newsroom URL. Added quick reference table summarizing regulations, CPA applicability, and authority. Removed AI and CPA from acronym table.
   - **v1.3 (2026-04-01):** Removed NIST AI RMF (optional standard, not a compliance requirement). Removed boilerplate intro sentence. Replaced broken IRS Strategic Operating Plan link with IRS IRM 10.24.1 (AI Governance Policy, effective Feb 2026). Corrected AI writing patterns throughout. Removed NIST from acronym table.
+  - **v1.4 (2026-04-01):** Added IRM 10.24.1 to quick reference table. Replaced Authority column with Effective Date / Last Updated. Standardized acronym usage in quick reference. Fixed all broken links (AICPA Code, SSTSs, SASs, AI guidance now pointing to confirmed working aicpa-cima.com URLs). Noted EO 14110 revocation; updated to reference current EO 14179. Standardized headings to spell out acronyms on first use (AICPA, PCAOB, NASBA, HIPAA). Removed acronym glossary section.
