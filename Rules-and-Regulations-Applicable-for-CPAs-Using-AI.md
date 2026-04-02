@@ -33,7 +33,7 @@ The table below summarizes the primary rules that apply when CPAs use AI tools. 
 | Utah AI Policy Act (SB 149) | CPAs in regulated professions must disclose use of generative AI to clients when asked. Disclosure is required when AI is used for text, audio, or visual communication in the course of providing professional services. | [05/01/2024](https://le.utah.gov/~2024/bills/static/SB0149.html) |
 | Texas TRAIGA (HB 149) | Prohibits specific harmful AI uses including manipulation and discrimination. Narrower in scope than other state laws; does not impose comprehensive requirements on CPA firms but prohibits deceptive or harmful AI practices that could arise in client-facing work. | [01/01/2026](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149) |
 | Connecticut PA 25-113 | Amends the CT Data Privacy Act to require disclosure when personal data is used to train LLMs. Applies to any firm subject to CTDPA, including professional service firms that use client data to train or fine-tune AI models. | [07/01/2026](https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00113-R00SB-00001-PA.PDF) |
-| HIPAA | AI vendors that process PHI on behalf of a covered entity require a BAA and must meet HIPAA security standards. | [12/27/2024(https://www.hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/factsheet/index.html) |
+| HIPAA | AI vendors that process PHI on behalf of a covered entity require a BAA and must meet HIPAA security standards. | [12/27/2024](https://www.hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/factsheet/index.html) |
 
 ---
 
