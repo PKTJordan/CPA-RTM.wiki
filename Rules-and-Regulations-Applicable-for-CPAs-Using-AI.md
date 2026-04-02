@@ -19,7 +19,7 @@ The table below summarizes the primary rules that apply when CPAs use AI tools. 
 
 | Regulation / Standard | How It Applies to CPAs Using AI | Effective Date |
 |---|---|---|
-| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | human plz halp |
+| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | [06/12/2014](https://www.irs.gov/pub/irs-pdf/pcir230.pdf) |
 | IRS IRM 10.24.1 | Establishes IRS policy prohibiting input of sensitive information into unauthorized AI systems and requiring human verification of AI-generated content before use or presentation. | [02/10/2026](https://www.irs.gov/irm/part10/irm_10-024-001r) |
 | IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | human plz halp |
 | FTC Safeguards Rule / GLBA (16 CFR Part 314) | CPAs classified as financial institutions under GLBA must include AI tools in their WISP. Covers all systems handling nonpublic personal information (NPI). | [06/09/2023](https://www.ftc.gov/legal-library/browse/rules/safeguards-rule) |
