@@ -11,9 +11,7 @@
 
 ## Introduction
 
-This document serves as a centralized reference for Certified Public Accountants (CPAs) and accounting professionals navigating the use of artificial intelligence (AI) tools in their practice. As AI adoption accelerates across the profession, CPAs face obligations under federal law, professional standards, and state regulations that govern how AI may be used in client engagements, tax practice, audit work, and data handling.
-
-This document is maintained as a living reference. All cited sources link to official government (.gov), professional organization (.org), or otherwise authoritative sources.
+This document covers the federal regulations, professional standards, and state laws that CPAs must understand and comply with when using AI tools. These requirements apply across tax, audit, and client advisory work regardless of which AI tools a firm uses.
 
 ---
 
@@ -27,7 +25,6 @@ The table below summarizes the primary rules that apply when CPAs use AI tools. 
 | IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | IRS |
 | FTC Safeguards Rule (16 CFR Part 314) | Tax preparers classified as financial institutions under GLBA must include AI tools in their written information security program (WISP). | FTC / GLBA |
 | SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | CPAs advising public company clients must understand AI-related cybersecurity risks that may trigger material incident disclosure obligations. | SEC |
-| NIST AI Risk Management Framework (AI RMF 1.0) | Voluntary but widely adopted framework for identifying and managing AI-related risks. Recommended baseline for firms evaluating or deploying AI tools. | NIST |
 | AICPA Code of Professional Conduct | Integrity, objectivity, due care, and client confidentiality standards (ET 1.300, 1.310, 0.300, 1.700) apply in full to AI-assisted work. Uploading client data to AI tools without a data processing agreement may violate ET 1.700.001. | AICPA |
 | AICPA Statements on Standards for Tax Services (SSTSs) | Members remain responsible for all tax return positions regardless of AI involvement. SSTS No. 1 applies to any position taken using AI-generated analysis. | AICPA |
 | AICPA Statements on Auditing Standards (SASs) | AI tools used in engagements are treated as audit tools under GAAS. The auditor retains full responsibility for procedures and conclusions. | AICPA |
@@ -52,10 +49,10 @@ Relevant sections: Section 10.22 (Diligence as to Accuracy), Section 10.33 (Best
 
 ---
 
-**IRS Ongoing Guidance on Generative AI**
-The IRS has acknowledged the use of AI in tax administration and is actively evaluating its use by practitioners. CPAs should monitor the IRS Newsroom and Tax Pro Center for updated guidance.
+**IRS Internal Revenue Manual 10.24.1 — AI Governance Policy**
+Effective February 2026, IRM 10.24.1 establishes the IRS's official policy for AI governance, covering development, procurement, and use of AI systems. While the policy applies directly to IRS employees and contractors, it reflects IRS expectations that are relevant context for practitioners. Key provisions include: users may not input sensitive information into unauthorized AI systems, and AI-generated content must be verified by a human before use or presentation. CPAs working with IRS data or systems should be aware of these standards.
 
-**References:** [IRS Strategic Operating Plan (AI Initiatives)](https://www.irs.gov/about-irs/strategic-plan) | [IRS Tax Pro Center](https://www.irs.gov/tax-professionals)
+**References:** [IRS IRM 10.24.1 — AI Governance Policy](https://www.irs.gov/irm/part10/irm_10-024-001r) | [IRS Tax Pro Center](https://www.irs.gov/tax-professionals)
 
 ---
 
@@ -107,11 +104,6 @@ This order directs federal agencies to develop standards for AI safety and secur
 
 ---
 
-**NIST AI Risk Management Framework (AI RMF 1.0)**
-NIST published the AI RMF to help organizations manage risks associated with AI systems. CPAs managing AI risk for clients or within their own firms can use this framework as a baseline.
-
-**References:** [NIST AI RMF 1.0 (PDF)](https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf) | [NIST AI RMF Overview](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)
-
 ---
 
 ## Professional Standards
@@ -138,14 +130,14 @@ The SSTSs establish standards for members in tax practice. When AI is used to pr
 ---
 
 **AICPA Statements on Auditing Standards (SASs)**
-Auditors using AI-assisted tools remain fully responsible for audit procedures and conclusions under GAAS. The AICPA has noted that AI tools qualify as "audit tools" subject to the same oversight requirements as any other technology used in an engagement.
+Auditors using AI-assisted tools remain fully responsible for audit procedures and conclusions under GAAS. AI tools used in an engagement are subject to the same oversight requirements as any other technology the auditor deploys.
 
 **References:** [AICPA Clarified Statements on Auditing Standards](https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html)
 
 ---
 
 **AICPA Resources on AI in Accounting**
-The AICPA has published guidance and toolkits for practitioners evaluating AI adoption, including considerations for client confidentiality, quality management, and professional responsibility.
+The AICPA has published guidance and toolkits for practitioners on AI adoption, covering client confidentiality obligations, quality management, and professional responsibility considerations.
 
 **References:** [Considerations for Implementing AI in Accounting (AICPA-CIMA)](https://www.aicpa-cima.com/professional-insights/download/considerations-for-implementing-ai-in-accounting)
 
@@ -154,7 +146,7 @@ The AICPA has published guidance and toolkits for practitioners evaluating AI ad
 ### PCAOB
 
 **PCAOB Standards and AI in Audits**
-The PCAOB has not yet issued AI-specific standards, but existing standards on the use of the work of specialists and on IT general controls apply when auditors use AI tools. The PCAOB has signaled it is monitoring AI use in audits.
+No AI-specific PCAOB standard exists yet, but existing standards on the use of specialists and IT general controls apply when auditors use AI tools. The PCAOB has publicly stated it is monitoring AI use in audits and may issue targeted guidance.
 
 **References:** [PCAOB AS 1105 (Audit Evidence)](https://pcaobus.org/Standards/Auditing/Pages/AS1105.aspx) | [PCAOB News and Releases](https://pcaobus.org/News/Releases)
 
@@ -163,7 +155,7 @@ The PCAOB has not yet issued AI-specific standards, but existing standards on th
 ### NASBA
 
 **CPA Licensure and Continuing Education**
-NASBA and state boards are beginning to incorporate AI literacy into CPE requirements. CPAs should verify their state board's current CPE guidance, as some states are adding technology-related CPE requirements.
+Some state boards have added or are adding AI literacy requirements to CPE. CPAs should verify their state board's current CPE requirements, as these vary by jurisdiction and are changing.
 
 **References:** [NASBA State Board Directory](https://nasba.org/stateboards/)
 
@@ -171,7 +163,7 @@ NASBA and state boards are beginning to incorporate AI literacy into CPE require
 
 ## State-Level Regulations
 
-State-level AI regulation is an evolving area. CPAs must comply with both state CPA licensing requirements and any applicable state AI or privacy laws. Selected examples:
+State-level AI and privacy laws vary significantly and are changing quickly. CPAs must comply with both state licensing requirements and any state AI or privacy laws applicable to their clients. Selected examples:
 
 ### California
 
@@ -183,7 +175,7 @@ California residents have rights over their personal data, including data proces
 ---
 
 **California AI Legislation**
-California has been active in AI regulation. CPAs in California or serving California clients should monitor the California Legislature for AI-related bills.
+California has passed multiple AI-related bills and continues to introduce new ones. CPAs in California or serving California clients should monitor the California Legislature for current and pending AI requirements.
 
 **References:** [California Legislature](https://leginfo.legislature.ca.gov)
 
@@ -256,7 +248,6 @@ For more information, visit [pktech.net](https://pktech.net).
 | HIPAA | Health Insurance Portability and Accountability Act | A federal law establishing standards for the protection of protected health information. |
 | IRS | Internal Revenue Service | The U.S. federal tax collection agency responsible for administering the Internal Revenue Code. |
 | NASBA | National Association of State Boards of Accountancy | An organization representing the 55 U.S. boards of accountancy that regulate the CPA profession. |
-| NIST | National Institute of Standards and Technology | A federal agency that develops technology standards, including the AI Risk Management Framework. |
 | NPI | Nonpublic Personal Information | Personally identifiable financial information that is not publicly available, protected under GLBA. |
 | PCAOB | Public Company Accounting Oversight Board | A nonprofit corporation established by SOX to oversee the audits of public companies and SEC-registered broker-dealers. |
 | PHI | Protected Health Information | Individually identifiable health information protected under HIPAA. |
@@ -275,3 +266,4 @@ For more information, visit [pktech.net](https://pktech.net).
 - **v1.0 (2026-04-01):** Initial document created. Includes federal regulations (IRS Circular 230, FTC Safeguards Rule, SEC cybersecurity rules, EO 14110, NIST AI RMF), professional standards (AICPA Code, SSTSs, SASs, PCAOB), state regulations (California, Colorado), and data privacy requirements (GLBA, HIPAA, AICPA confidentiality).
   - **v1.1 (2026-04-01):** Removed document retention quick reference section (not relevant to AI wiki). Removed table of contents. Updated reference style to inline pipe-separated links. Added PK Tech disclaimer and subtitle. Updated acronym table to three-column format; added SOC 2; removed retention-only entries.
   - **v1.2 (2026-04-01):** Fixed IRS AI guidance reference to point to IRS Strategic Operating Plan instead of generic newsroom URL. Added quick reference table summarizing regulations, CPA applicability, and authority. Removed AI and CPA from acronym table.
+  - **v1.3 (2026-04-01):** Removed NIST AI RMF (optional standard, not a compliance requirement). Removed boilerplate intro sentence. Replaced broken IRS Strategic Operating Plan link with IRS IRM 10.24.1 (AI Governance Policy, effective Feb 2026). Corrected AI writing patterns throughout. Removed NIST from acronym table.
