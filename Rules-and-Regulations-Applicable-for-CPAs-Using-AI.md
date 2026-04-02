@@ -23,7 +23,7 @@ The table below summarizes the primary rules that apply when CPAs use AI tools. 
 
 | Regulation / Standard | How It Applies to CPAs Using AI | Authority |
 |---|---|---|
-| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner — not the AI tool — remains responsible for all advice and return positions. | IRS |
+| IRS Circular 230 (31 CFR Part 10) | Competence, diligence, and accuracy standards apply fully to AI-assisted tax work. The practitioner (not the AI tool) remains responsible for all advice and return positions. | IRS |
 | IRS Publication 4557 | AI tools that process taxpayer data must meet the same administrative, technical, and physical safeguard standards as any other system in the firm. Annual security plan review is required. | IRS |
 | FTC Safeguards Rule (16 CFR Part 314) | Tax preparers classified as financial institutions under GLBA must include AI tools in their written information security program (WISP). | FTC / GLBA |
 | SEC Cybersecurity Disclosure Rules (17 CFR Parts 229, 249) | CPAs advising public company clients must understand AI-related cybersecurity risks that may trigger material incident disclosure obligations. | SEC |
