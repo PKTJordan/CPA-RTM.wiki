@@ -228,9 +228,11 @@ CPAs who provide financial or tax services are covered financial institutions un
 
 ### Health Insurance Portability and Accountability Act (HIPAA)
 
-CPAs working with healthcare clients may encounter protected health information (PHI). If a CPA firm is acting as a business associate of a covered entity and uses an AI vendor that has access to ePHI, both the CPA firm and the AI vendor must execute a Business Associate Subcontractor Agreement. The vendor cannot access or process ePHI without one in place.
+Many CPAs do not realize they are subject to HIPAA as a business associate, even when they have no direct involvement in healthcare. A common example: a CPA firm receives a copy of a healthcare client's QuickBooks file. When a covered entity issues a refund to a patient, standard practice in QuickBooks is to create the patient as a vendor using their first and last name, then record the credit. That combination of a patient name tied to a financial transaction is ePHI. The CPA firm now holds ePHI, making them a business associate under HIPAA whether they intended to or not.
 
-**References:** [HIPAA for Professionals (HHS)](https://www.hhs.gov/hipaa/for-professionals/index.html)
+If a CPA firm is acting as a business associate of a covered entity and uses an AI vendor that has access to that ePHI, both the CPA firm and the AI vendor must execute a Business Associate Subcontractor Agreement. The vendor cannot access or process ePHI without one in place.
+
+**References:** [HIPAA for Professionals (HHS)](https://www.hhs.gov/hipaa/for-professionals/index.html) | [HHS: Business Associate Guidance](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html)
 
 ---
 
