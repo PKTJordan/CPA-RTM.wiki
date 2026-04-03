@@ -102,15 +102,6 @@ Effective December 2023, public companies must disclose material cybersecurity i
 
 ---
 
-### Federal Trade Commission (FTC)
-
-**FTC Guidance on AI Use**
-The FTC has issued guidance stating that companies using AI are responsible for ensuring their AI tools operate in a fair, transparent, and non-deceptive manner. CPAs in advisory roles should be aware of this guidance when recommending AI tools to clients.
-
-**References:** [Aiming for Truth, Fairness, and Equity in Your Company's Use of AI (FTC)](https://www.ftc.gov/business-guidance/blog/2021/04/aiming-truth-fairness-equity-your-companys-use-ai)
-
----
-
 ## Professional Standards
 
 ### American Institute of Certified Public Accountants (AICPA)
@@ -237,7 +228,7 @@ CPAs who provide financial or tax services are covered financial institutions un
 
 ### Health Insurance Portability and Accountability Act (HIPAA)
 
-CPAs working with healthcare clients may encounter protected health information (PHI). If AI tools process PHI, those tools and any third-party vendors must comply with HIPAA. A Business Associate Agreement (BAA) is required from any AI vendor handling PHI on behalf of a covered entity.
+CPAs working with healthcare clients may encounter protected health information (PHI). If a CPA firm is acting as a business associate of a covered entity and uses an AI vendor that has access to ePHI, both the CPA firm and the AI vendor must execute a Business Associate Subcontractor Agreement. The vendor cannot access or process ePHI without one in place.
 
 **References:** [HIPAA for Professionals (HHS)](https://www.hhs.gov/hipaa/for-professionals/index.html)
 
@@ -261,5 +252,4 @@ For more information, visit [pktech.net](https://pktech.net).
 
 ## Changes and Updates
 
-- **v1.0 (2026-04-01):** Initial publication. Covers federal regulations (IRS Circular 230, IRM 10.24.1, Publication 4557, FTC Safeguards Rule, SEC cybersecurity disclosure rules, FTC AI guidance), professional standards (AICPA Code of Conduct, SSTSs, SASs, PCAOB AS 1105), state laws (California CCPA/CPRA, Colorado AI Act, Utah AI Policy Act, Texas TRAIGA, Connecticut PA 25-113), and data privacy requirements (GLBA, HIPAA). SEC section scoped to public company engagements only.
-  - **v1.1 (2026-04-02):** Removed effective date column from quick reference. Tightened takeaways section. Fixed em dash in IRM 10.24.1 heading. Removed NASBA section. Expanded Colorado SB 24-205 with specific CPA obligations.
+- **v1.0 (2026-04-02):** Initial publication. Covers federal regulations (IRS Circular 230, IRM 10.24.1, Publication 4557, FTC Safeguards Rule, SEC cybersecurity disclosure rules), professional standards (AICPA Code of Conduct, SSTSs, SASs, PCAOB AS 1105), state laws (California CCPA/CPRA, Colorado AI Act, Utah AI Policy Act, Texas TRAIGA, Connecticut PA 25-113), and data privacy requirements (GLBA, HIPAA). SEC section scoped to public company engagements only.
