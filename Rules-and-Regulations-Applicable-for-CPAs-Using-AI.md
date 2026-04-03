@@ -13,7 +13,7 @@ This document covers the federal regulations, professional standards, and state 
 
 ---
 
-## What This Means in Practice
+## Long Story Short - Here's the Takeaways
 
 The regulations covered in this document point to three core obligations every CPA firm needs to address before deploying AI tools.
 
@@ -178,13 +178,6 @@ State-level AI and privacy laws vary significantly and are changing quickly. CPA
 California residents have rights over their personal data, including data processed by AI systems. CPAs handling California client data must ensure AI tools comply with CCPA/CPRA requirements, including purpose limitation and data minimization.
 
 **References:** [California Consumer Privacy Act (CA DOJ)](https://oag.ca.gov/privacy/ccpa)
-
----
-
-**California AI Legislation**
-California has passed multiple AI-related bills and continues to introduce new ones. CPAs in California or serving California clients should monitor the California Legislature for current and pending AI requirements.
-
-**References:** [California Legislature](https://leginfo.legislature.ca.gov)
 
 ---
 
